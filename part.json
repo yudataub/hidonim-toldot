@@ -1,0 +1,23 @@
+{
+ "slug": "hidonim-toldot",
+ "url": "https://www.kol-toda.co.il/hidonim-toldot/",
+ "repo": "yudataub/hidonim-toldot",
+ "title": "סיפורי חיים של גדולי ישראל",
+ "counts": {},
+ "pages": [
+  {
+   "path": "index.html",
+   "title": "סיפורי חיים של גדולי ישראל – חידונים לילדים",
+   "description": "קוראים סיפורי חיים קצרים ומנוקדים של גדולי ישראל, ואז משחקים. כל התשובות נמצאות בסיפור. בחינם."
+  },
+  {
+   "path": "rashi.html",
+   "title": "הסיפור של רש״י – חידון על סיפור החיים",
+   "description": "הסיפור של רש״י לילדים: 7 סיפורים קצרים ומנוקדים, ו-10 משחקים על מה שקראנו. בחינם."
+  }
+ ],
+ "n_pages": 2,
+ "lastmod": "2026-12-28",
+ "source": "2f4a0cc085916b341182a09ba0a7ef7925751935",
+ "context": "3e44c0a8319bcb6e"
+}
